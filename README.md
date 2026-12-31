@@ -19,32 +19,6 @@ All metrics follow the standard BTS / DOT 15-minute rule:
 - **Cancelled Flight:** `Cancelled == 1` (`102,876` flights, `1.47%` of scheduled flights).
 - **Minimum Volume Filters:** Airports `>= 10,000` flights (Q1), routes `>= 1,000` completed flights (Q5), cancellation routes `>= 500` scheduled flights (Q6), and airline + origin pairs `>= 1,000` scheduled flights (Q6).
 
-## Folder Structure
-
-```text
-Aviation_Analytics_Project/
-├── data/
-│   ├── flights.csv
-│   ├── airlines.csv
-│   ├── airports.csv
-│   └── cancellation_codes.csv
-├── notebooks/
-│   └── aviation_analysis.ipynb
-├── src/
-│   ├── analysis.py
-│   └── generate_report.py
-├── visualizations/
-│   ├── 01_airport_delays.png
-│   ├── 02_airline_otp.png
-│   ├── 03_delay_causes.png
-│   ├── 04_temporal_delays.png
-│   ├── 05_route_delay_rates.png
-│   └── 06_cancellations.png
-├── report/
-│   └── Aviation_Analytics_Report.pdf
-└── README.md
-```
-
 ## Key Findings
 1. **Airports (Q1):** `DFW` (`87,794` delayed departures, `28.58%`), `DEN` (`80,611`), `ORD` (`80,485`), and `ATL` (`72,953`) have the largest delay volume. By rate (`>= 10k` flights), `SFB` (`28.71%` dep / `36.30%` arr), `DFW` (`28.58%` dep), `DCA` (`28.36%` arr), and `EWR` (`27.22%` arr) rank highest.
 2. **Airlines (Q2):** `Hawaiian Airlines (HA)` leads overall at `82.72%` OTP, and `Delta Air Lines (DL)` leads major carriers at `80.21%` OTP on `1.03M` flights. `Southwest (WN)` flew the most flights (`1.39M`) with `78.60%` OTP and a `0.85%` cancel rate. `Frontier (F9)` (`72.09%`) and `PSA Airlines (OH)` (`72.47%`, `4.58%` cancel rate) performed worst.
